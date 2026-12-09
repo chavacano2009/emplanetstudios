@@ -31,7 +31,7 @@ El servicio de Desarrollo Web enlaza al portafolio **https://www.rocasoftwaresol
 
 - emplanet.studios@gmail.com
 - rocasoftwaresolutions@gmail.com
-- WhatsApp: +52 55 23 34 88 08 (`https://wa.me/525523348808`)
+
 
 El formulario envía a ambos correos mediante `mailto:`.
 
